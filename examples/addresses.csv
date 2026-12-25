@@ -1,0 +1,3 @@
+Name,IPAddress,SubnetMask
+demo-net,192.0.2.0,255.255.255.0
+demo-host,198.51.100.7,255.255.255.255

@@ -1,0 +1,15 @@
+config firewall address
+    edit "demo-net"
+        set type ipmask
+        set subnet 192.0.2.0 255.255.255.0
+    next
+    edit "demo-host"
+        set type ipmask
+        set subnet 198.51.100.7 255.255.255.255
+    next
+end
+config firewall addrgrp
+    edit "demo-sites"
+        set member "demo-net" "demo-host"
+    next
+end

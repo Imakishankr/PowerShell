@@ -1,0 +1,23 @@
+# Local data and generated configurations
+*.xlsx
+*.xls*
+*.csv
+*.txt
+*.conf
+*.cfg
+*.log
+*.env
+.env*
+*.pem
+*.key
+*.pfx
+*.p12
+*.bak
+*.zip
+/local/
+/output/
+.vscode/
+.DS_Store
+Thumbs.db
+!examples/addresses.csv
+!examples/expected.txt
